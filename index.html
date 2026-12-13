@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>작품 감상 보드</title>
 <meta name="claude:search" content="미술 감상 수업용 실시간 화이트보드. 학생은 QR로 접속해 메모지를 자유롭게 붙이고, 선생님은 코드로 들어가 페이지를 넘기면 모두의 화면이 함께 넘어갑니다. 1쪽은 '감상이란?' 마인드맵, 2쪽은 작품을 보고 생각 붙이기. 패들렛 같은 협업 메모 보드.">
@@ -21,7 +22,7 @@ window.FIREBASE_CONFIG = {
 window.DEMO_TEACHER_CODE = "1234";
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gaegu:wght@700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--ink:#1d2340;--blue:#2f4bd8;--blue2:#e9edff;--sun:#ffd43b;--line:#d9ddea;--muted:#5d6482}
 *{box-sizing:border-box;min-width:0}
@@ -83,8 +84,8 @@ header h1{font:28px/1.05 Jua,sans-serif;margin:0;letter-spacing:-.5px}
 #board[data-page="1"] #art,#board[data-page="2"] #hub,#board[data-page="2"] #lines,#board[data-page="1"] #q{display:none}
 .note{position:absolute;transform:translate(-50%,-50%) rotate(var(--r,0deg));width:200px;min-height:110px;padding:14px 16px 12px;border-radius:4px 4px 18px 4px;box-shadow:0 3px 0 rgba(0,0,0,.08),0 8px 18px rgba(29,35,64,.14);touch-action:none;user-select:none;-webkit-user-select:none;transition:box-shadow .15s}
 #board[data-page="1"] .note{width:180px;min-height:90px}
-.note .txt{font:26px/1.2 Gaegu,cursive;white-space:pre-wrap;overflow-wrap:anywhere}
-#board[data-page="2"] .note .txt{font-size:23px}
+.note .txt{font:24px/1.3 Jua,sans-serif;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+#board[data-page="2"] .note .txt{font-size:21px}
 .note .who{font-size:14px;color:rgba(29,35,64,.7);margin-top:6px}
 .note.can{cursor:grab}
 .note.mine{outline:3px solid var(--ink);outline-offset:2px}
@@ -125,7 +126,7 @@ header h1{font:28px/1.05 Jua,sans-serif;margin:0;letter-spacing:-.5px}
 .card p{margin:0 0 14px;color:var(--muted)}
 .card label{display:block;font-weight:700;margin:12px 0 6px}
 .card input[type=text],.card input[type=password],.card textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
-.card textarea{min-height:130px;resize:vertical;font:26px/1.25 Gaegu,cursive}
+.card textarea{min-height:130px;resize:vertical;font:22px/1.4 Jua,sans-serif;word-break:keep-all}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:flex-end}
 .btn{background:var(--blue);color:#fff}
 .ghost{background:#eef0f6;color:var(--ink)}
